@@ -1,0 +1,135 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+}
+
+.login-wrapper {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    width: 100%;
+    max-width: 1000px;
+}
+
+@media (min-width: 992px) {
+    .login-wrapper {
+        min-height: 600px;
+    }
+
+    .left-panel {
+        min-height: 100%;
+    }
+}
+
+.bg-brand-gradient {
+    background: linear-gradient(135deg, #15439a 0%, #0a2055 100%);
+}
+
+.logo-circle {
+    width: 35px;
+    height: 35px;
+    background-color: white;
+    color: #15439a;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.feature-list li {
+    margin-bottom: 1rem;
+    font-weight: 300;
+    color: #e0e7ff;
+    font-size: 0.95rem;
+}
+
+.feature-list i {
+    width: 25px;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #374151;
+}
+
+.input-group-custom {
+    position: relative;
+}
+
+.input-group-custom .icon-left {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    z-index: 4;
+}
+
+.input-group-custom .icon-right {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    z-index: 4;
+    cursor: pointer;
+}
+
+.input-group-custom .form-control {
+    padding-left: 45px;
+    padding-right: 45px;
+    height: 50px;
+    border-radius: 12px;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    font-size: 0.875rem;
+}
+
+.input-group-custom .form-control:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25);
+    background-color: #fff;
+}
+
+.input-group-custom .form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.invalid-feedback-custom {
+    font-size: 0.875rem;
+    color: #dc3545;
+    margin-top: 0.25rem;
+}
+
+.btn-primary-custom {
+    background-color: #154bb4;
+    border: none;
+    height: 50px;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: #113a8c;
+    transform: translateY(-1px);
+}
+
+.illustration-bg {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 100%;
+    max-width: 350px;
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+@media (max-width: 991.98px) {
+    .illustration-bg {
+        display: none;
+    }
+}
